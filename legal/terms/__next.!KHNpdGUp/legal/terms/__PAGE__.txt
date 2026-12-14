@@ -1,0 +1,60 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0e5xa0zntgldp.js"
+3:"/_next/static/chunks/0_f0cpt8288be.js"
+4:I[32341,["$2","$3"],"AuthProvider"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+a:"/_next/static/chunks/272gfvrm4-aeg.js"
+b:"/_next/static/chunks/1ksgprtzvrw2j.js"
+c:I[49587,["$2","$3","$a","$b"],"SiteNav"]
+d:I[49587,["$2","$3","$a","$b"],"SiteFooter"]
+15:I[58655,["$2","$3","$a","$b"],"PageHero"]
+16:I[58655,["$2","$3","$a","$b"],"Container"]
+17:I[58655,["$2","$3","$a","$b"],"Prose"]
+2c:"ViewportBoundary"
+2d:I[97367,["$2","$3"],"$2c"]
+2e:"MetadataBoundary"
+2f:I[97367,["$2","$3"],"$2e"]
+30:"$Sreact.suspense"
+31:I[27201,["$2","$3"],"IconMark"]
+:HL["/_next/static/chunks/2_npfg8ffrrk6.css","style"]
+:HL["/_next/static/chunks/4160jy_bstjhq.css","style"]
+8:X
+11:X
+11:C
+14:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L15",null,{"eyebrow":"Legal · Last updated 13 December 2026","title":"Terms of Service","lead":"The agreement between you and ORVEXA when you use the ORVEXA app and website."}],["$","$L16",null,{"className":"pb-28","children":["$","$L17",null,{"children":[["$","h2",null,{"children":"1. The service"}],["$","p",null,{"children":"ORVEXA is a desktop assistant for Windows that can understand voice and text, answer questions and carry out actions on your computer with your permission. Some features run entirely on your computer; account features (sign-in, synced conversations, memories and preferences) are provided online."}],["$","h2",null,{"children":"2. Your account"}],["$","ul",null,{"children":[["$","li",null,{"children":"You must be at least 13 years old (or the minimum age in your country) to create an account."}],["$","li",null,{"children":"You are responsible for keeping your password safe and for activity under your account."}],["$","li",null,{"children":"You must give accurate information and keep your email address up to date."}]]}],"$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29"]}]}]],null,"$L2a"]}],"p":"$@2b","v":null,"s":"$8"}}]]
+12:[["children",{"s":"terms","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@13","v":"$11","s":"$8"},"c":"$Q14"}]]
+f:[["children",{"s":"legal","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@10","v":"$11","s":"$8"},"c":"$Q12"}]]
+9:[["children",{"s":"(site)","h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/272gfvrm4-aeg.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/1ksgprtzvrw2j.js","async":true}]],[["$","a",null,{"href":"#main","className":"sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-lg focus:bg-navy focus:px-4 focus:py-2","children":"Skip to content"}],["$","$Lc",null,{}],["$","main",null,{"id":"main","className":"relative","children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:props:children:props:children:props:notFound:0:1:props:style","children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":"$0:t:t:d:r:props:children:1:props:children:props:children:props:children:props:notFound:0:1:props:children:props:children:1:props:style","children":404}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:props:children:props:children:props:notFound:0:1:props:children:props:children:2:props:style","children":["$","h2",null,{"style":"$0:t:t:d:r:props:children:1:props:children:props:children:props:children:props:notFound:0:1:props:children:props:children:2:props:children:props:style","children":"This page could not be found."}]}]]}]}]],[]]}]}],["$","$Ld",null,{}]]]}],"p":"$@e","v":null,"s":"$8"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2_npfg8ffrrk6.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/4160jy_bstjhq.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/0e5xa0zntgldp.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/0_f0cpt8288be.js","async":true}]],["$","html",null,{"lang":"en","className":"_5qCx7q_variable xdorAa_variable","children":["$","body",null,{"className":"min-h-dvh","children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#030201"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L2f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$30",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Terms of Service · ORVEXA"}],["$","meta","1",{"name":"description","content":"ORVEXA is a voice AI assistant for Windows: talk to her and she opens apps, plays music, writes code, builds websites and runs your PC for you."}],["$","meta","2",{"name":"application-name","content":"ORVEXA"}],["$","meta","3",{"property":"og:title","content":"ORVEXA — The AI assistant for Windows"}],["$","meta","4",{"property":"og:description","content":"ORVEXA is a voice AI assistant for Windows: talk to her and she opens apps, plays music, writes code, builds websites and runs your PC for you."}],["$","meta","5",{"property":"og:url","content":"https://rashendramath.github.io/"}],["$","meta","6",{"property":"og:site_name","content":"ORVEXA"}],["$","meta","7",{"property":"og:type","content":"website"}],["$","meta","8",{"name":"twitter:card","content":"summary"}],["$","meta","9",{"name":"twitter:title","content":"ORVEXA — The AI assistant for Windows"}],["$","meta","10",{"name":"twitter:description","content":"ORVEXA is a voice AI assistant for Windows: talk to her and she opens apps, plays music, writes code, builds websites and runs your PC for you."}],["$","link","11",{"rel":"icon","href":"/favicon.ico?favicon.0inr9mtwr9vu3.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L31","12",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@32","v":null,"s":"$8"}},"u":"$@33","b":"hZFUdWjny0S7EedsN1ULI"}
+34:I[22016,["$2","$3","$a","$b"],""]
+35:I[97367,["$2","$3"],"OutletBoundary"]
+18:["$","h2",null,{"children":"3. Acceptable use"}]
+19:["$","p",null,{"children":"You agree not to use ORVEXA to break the law, harm others, access systems or data you are not authorised to access, distribute malware, or attempt to bypass the product's safety controls, usage limits or payment."}]
+1a:["$","h2",null,{"children":"4. Actions on your computer"}]
+1b:["$","p",null,{"children":"ORVEXA only performs actions you request. Actions that change or delete data, run commands or close applications require your approval. You remain responsible for the actions you approve. AI can make mistakes: review plans before approving them, and keep backups of important files."}]
+1c:["$","h2",null,{"children":"5. AI output"}]
+1d:["$","p",null,{"children":"Answers are generated by AI and may be inaccurate or incomplete. Do not rely on them as professional (for example medical, legal or financial) advice."}]
+1e:["$","h2",null,{"children":"6. Plans, payment and cancellation"}]
+1f:["$","p",null,{"children":["The Free plan is free of charge. Paid plans (Plus and Premium) are billed in advance each month through our payment partner, which acts as the merchant of record and handles payment, invoices and applicable taxes. You can cancel at any time; your plan stays active until the end of the paid period. Refunds are described in our ",["$","$L34",null,{"href":"/legal/refunds/","children":"Refund Policy"}],". We may change prices with at least 30 days' notice before your next billing date."]}]
+20:["$","h2",null,{"children":"7. Your content"}]
+21:["$","p",null,{"children":["You own what you type, say and save. You give us permission to store and process it only as needed to provide the service to you. See our ",["$","$L34",null,{"href":"/legal/privacy/","children":"Privacy Policy"}],"."]}]
+22:["$","h2",null,{"children":"8. Availability and changes"}]
+23:["$","p",null,{"children":"We work to keep ORVEXA available and improving, but we don't guarantee it will be uninterrupted or error-free. We may add, change or remove features; if a change significantly reduces a paid plan you've paid for, you may cancel and request a pro-rata refund."}]
+24:["$","h2",null,{"children":"9. Termination"}]
+25:["$","p",null,{"children":"You may delete your account at any time in Settings. We may suspend accounts that seriously or repeatedly breach these terms."}]
+26:["$","h2",null,{"children":"10. Liability"}]
+27:["$","p",null,{"children":"To the extent permitted by law, ORVEXA is provided “as is”, and our total liability for any claim is limited to the amount you paid us in the 12 months before the claim. Nothing in these terms limits rights you have under consumer protection law that cannot be limited."}]
+28:["$","h2",null,{"children":"11. Changes to these terms"}]
+29:["$","p",null,{"children":"If we make material changes we will tell you by email or in the app before they take effect. Continuing to use ORVEXA after that means you accept the updated terms."}]
+2a:["$","$L35",null,{"children":["$","$30",null,{"name":"Next.MetadataOutlet","children":"$@36"}]}]
+8:300
+36:null
+33:true
+8:C
+13:"$undefined"
+10:"$undefined"
+e:"$undefined"
+7:"$undefined"
+32:"$undefined"
+2b:"$undefined"

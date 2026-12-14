@@ -1,0 +1,7 @@
+User-Agent: *
+Allow: /
+Disallow: /app/
+Disallow: /auth/
+Disallow: /reset-password/
+
+Sitemap: https://rashendramath.github.io/sitemap.xml
