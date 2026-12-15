@@ -1,7 +1,7 @@
 {
-  "name": "Zorinja",
-  "short_name": "Zorinja",
-  "description": "Tell Zorinja on your PC what to do, from your phone.",
+  "name": "Milova",
+  "short_name": "Milova",
+  "description": "Tell Milova on your PC what to do, from your phone.",
   "start_url": "/phone/",
   "scope": "/phone/",
   "display": "standalone",
