@@ -1,4 +1,4 @@
-/* ORVEXA microphone worklet: runs on the audio thread (keeps working when the window is in the
+/* Zorinja microphone worklet: runs on the audio thread (keeps working when the window is in the
    background), resamples the mic to 16 kHz mono and posts 20 ms frames with their loudness. */
 class OrvexaMic extends AudioWorkletProcessor {
   constructor() {
